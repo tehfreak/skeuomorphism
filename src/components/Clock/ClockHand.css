@@ -1,0 +1,17 @@
+.ClockHand {
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+}
+
+.ClockHand-body {
+    pointer-events: all;
+    position: absolute;
+    width: 10%;
+    height: 50%;
+    top: 0;
+    left: 50%;
+    margin-left: -5%;
+    background-color: black;
+}

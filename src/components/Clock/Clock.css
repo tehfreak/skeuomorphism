@@ -1,0 +1,7 @@
+.Clock {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    background: #e2e2e2;
+    border-radius: 50%;
+}

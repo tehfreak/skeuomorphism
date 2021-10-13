@@ -8,6 +8,11 @@
     overflow: hidden;
 }
 
+.Example-controls {
+    display: flex;
+    column-gap: 4rem;
+}
+
 .Example-control {
     width: 50dvh;
 }
