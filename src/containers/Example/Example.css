@@ -1,0 +1,13 @@
+.Example {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 0;
+    overflow: hidden;
+}
+
+.Example-control {
+    width: 50dvh;
+}

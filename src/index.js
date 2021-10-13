@@ -1,10 +1,11 @@
 import React from 'react'
 import ReactDOM from 'react-dom'
 import './index.css'
+import Example from './containers/Example/Example'
 
 ReactDOM.render(
     <React.StrictMode>
-        Skeuomorphism
+        <Example/>
     </React.StrictMode>,
     document.getElementById('root')
 )
