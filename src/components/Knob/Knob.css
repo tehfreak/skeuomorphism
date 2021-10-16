@@ -1,0 +1,5 @@
+.Knob {
+    display: contents;
+    --value: 0;
+    --valueNegative: 0;
+}

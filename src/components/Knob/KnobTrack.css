@@ -1,0 +1,33 @@
+.KnobTrack {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    padding: 2rem;
+}
+
+.KnobTrackTick {
+    position: absolute;
+    inset: 0;
+}
+
+.KnobTrackTick::before {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    display: block;
+    content: '';
+    width: 2px;
+    height: 8px;
+    margin-top: 16px;
+    margin-left: -1px;
+    background: #fff;
+    opacity: 0.3;
+}
+
+.KnobTrackTick_major::before {
+    height: 24px;
+    margin-top: 0;
+}
+
+.KnobTrackTick_active::before {
+    opacity: 1;
+}

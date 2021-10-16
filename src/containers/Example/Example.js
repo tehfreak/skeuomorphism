@@ -1,23 +1,35 @@
 import React from 'react'
+import Knob from '../../components/Knob/Knob'
+import KnobTorso from '../../components/Knob/KnobTorso'
+import KnobTrack from '../../components/Knob/KnobTrack'
 import './Example.css'
-import CircularSlider from '../../components/CircularSlider/CircularSlider'
-import Clock from '../../components/Clock/Clock'
-import Aperture from '../../components/Aperture/Aperture'
 
 export default function Example() {
     return (
         <div className="Example">
             <div className="Example-controls">
-                <div className="Example-control">
-                    <CircularSlider/>
+                <div className="Example-control" style={{ width: '32dvh' }}>
+                    <Knob min={-135} max={135}>
+                        <KnobTrack min={-135} max={135}>
+                            <KnobTorso />
+                        </KnobTrack>
+                    </Knob>
                 </div>
 
                 <div className="Example-control">
-                    <Clock/>
+                    <Knob>
+                        <KnobTrack stepMinor={3} stepMajor={30}>
+                            <KnobTorso />
+                        </KnobTrack>
+                    </Knob>
                 </div>
 
-                <div className="Example-control">
-                    <Aperture/>
+                <div className="Example-control" style={{ width: '32dvh' }}>
+                    <Knob min={-135} max={135}>
+                        <KnobTrack base={0}>
+                            <KnobTorso />
+                        </KnobTrack>
+                    </Knob>
                 </div>
             </div>
         </div>
